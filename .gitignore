@@ -1,0 +1,7 @@
+config.properties
+bin/
+.vscode/
+.settings/
+.classpath
+.project
+*.class
